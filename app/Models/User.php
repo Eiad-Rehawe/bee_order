@@ -45,4 +45,9 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    // Relations
+    public function meals() {
+        return $this->hasMany(Menu::class);
+    }
 }
